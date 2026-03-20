@@ -1,6 +1,14 @@
 import './style.css'
-import javascriptLogo from './javascript.svg'
+import javascriptLogo from './images/javascript.svg'
 import viteLogo from '/vite.svg'
+import likesButton from './images/like.svg'
+import londonImg from './images/london.jpg'
+import heart from '/heart.svg'
+
+
+//  heartLogo
+//  likesLogo
+
 import { setupCounter } from './counter.js'
 
 document.querySelector('#app').innerHTML = `
@@ -11,6 +19,17 @@ document.querySelector('#app').innerHTML = `
     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
       <img src="${javascriptLogo}" class="logo vanilla" alt="JavaScript logo" />
     </a>
+
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+      <img src="${likesButton}" class="logo vanilla" alt="JavaScript logo" />
+    </a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+      <img src="${londonImg}" class="logo vanilla" alt="JavaScript logo" />
+    </a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+      <img src="${heart}" class="logo vanilla" alt="JavaScript logo" />
+    </a>
+    
     <h1>Hello Vite!</h1>
     <div class="card">
       <button id="counter" type="button"></button>
